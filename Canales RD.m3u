@@ -1022,6 +1022,10 @@ https://s.emisoras.tv:8081/atv/index.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://video.dataserv.cc:3910/live/canal6honduraslive.m3u8
+#EXTINF:-1 tvg-name="AMC Series Latin America" tvg-logo="https://i.imgur.com/78K7mvQ.png" group-title="🌎 Latin America",AMC Series Latin America
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://streaming.onnethn.com/AMC/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Classic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj6g1Q60DAhc8_rCBHrgfjh-HZdTU_0lrA_v7hpRSImg&s=10" group-title="🌎 Latin America",Classic
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1054,6 +1058,10 @@ https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 http://167.249.23.102:8000/play/a0g8/index.m3u8
+#EXTINF:-1 tvg-name="Spectrum Noticias Todo El Día" tvg-country="US" tvg-logo="https://i.imgur.com/1sLmdqY.jpeg" group-title="Noticias",Spectrum Noticias Todo El Día
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://dbrb49pjoymg4.cloudfront.net/10001/99951414/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951414&ads.xumo_streamId=99951414&ads.channelId=99951414&ads.channelName=CharterSpectrumNoticias&ads.caid=CharterSpectrumNoticias&ads.csid=xumo_desktopweb_CharterSpectrumNoticias_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4229&ads.xumo_contentName=CharterSpectrumNoticias&ads.xumo_providerId=4229&ads.xumo_providerName=CharterSpectrumNoticias&ads.asnw=&ads.xumo_channelName=CharterSpectrumNoticias&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=6ef60798-af9d-291c-1b5c-b193c8b492fe&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB1-7&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 #EXTINF:-1 tvg-id="Canal8CCProducciones.py" tvg-name="Canal 8 C&C" tvg-country="PY" tvg-logo="https://i.imgur.com/SVj5fjg.jpg" group-title="🇵🇾 Paraguay",Canal 8 C&C
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1102,6 +1110,14 @@ https://d15svg0m77868y.cloudfront.net/v1/hemisphere_wapaplus_1/samsungheadend_us
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streamwipr.pr/hls/stream/index.m3u8
+#EXTINF:-1 tvg-name="Como Dice El Dicho" tvg-country="MX" tvg-logo="https://i.imgur.com/NGC5ZDU.png" group-title="Series",Como Dice El Dicho
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/04363255-8c02-47b6-bd52-4e2f0b5fba67/2.m3u8
+#EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV Arcos" tvg-country="ES" tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="🇪🇸 Spain",7TV Arcos
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8
 #EXTINF:-1 tvg-id="RadioCarnavalTV.es" tvg-name="Carnaval" tvg-country="ES" tvg-logo="https://pbs.twimg.com/profile_images/1498617906560737281/iOri7Ujk_200x200.jpg" group-title="🇪🇸 Spain",Carnaval
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1154,6 +1170,10 @@ https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGInfantil.es" tvg-name="TVG Xabarin" tvg-country="ES" tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" group-title="🇪🇸 Spain",TVG Xabarin
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" tvg-country="TR" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="🇹🇷 Türkiye",Kanal D Drama
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1322,6 +1342,10 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8
+#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us" tvg-name="HBO Family Latin America" tvg-country="US" tvg-logo="https://i.imgur.com/I8warjt.png" group-title="🇺🇸 United States",HBO Family Latin America
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
 #EXTINF:-1 tvg-id="HeyArnold.us" tvg-name="Hey Arnold!" tvg-country="US" tvg-logo="https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png" group-title="🇺🇸 United States",Hey Arnold!
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1454,10 +1478,10 @@ https://d2kowtvrzzi7ps.cloudfront.net/11602/88889716/hls/master.m3u8?ads.xumo_ch
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="Telemundo.us@EastHD" tvg-name="Telemundo Este" tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🇺🇸 United States",Telemundo Este
+#EXTINF:-1 tvg-id="Telemundo.us@EastHD" tvg-name="Telemundo Al Dia" tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🇺🇸 United States",Telemundo Al Dia
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
-https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
+https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/0380d2f2-5402-4171-9944-5e080e508b7d/3.m3u8
 #EXTINF:-1 tvg-id="Telemundo.us" tvg-name="Telemundo Florida" tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🇺🇸 United States",Telemundo Florida
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1574,10 +1598,6 @@ https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
-#EXTINF:-1 tvg-name="7TV Arcos" tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="🌐 International",7TV Arcos
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8
 #EXTINF:-1 tvg-name="Amo Mi Planeta" tvg-logo="https://lovetvchannels.com/wp-content/uploads/2025/04/LoveThePlanet_circle.png" group-title="🌐 International",Amo Mi Planeta
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1638,7 +1658,3 @@ https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playl
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cloudvideo.servers10.com:8081/8230/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="TVG Xabarin" tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" group-title="🌐 International",TVG Xabarin
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
