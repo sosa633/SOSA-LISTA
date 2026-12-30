@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="AguilaTV.do" tvg-name="Aguila TV RD" tvg-country="DO" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg" group-title="🇩🇴 Dominican Republic",Aguila TV RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
-http://fox.hostlagarto.com:8080/aguilatv/playlist.m3u8
+https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8
 #EXTINF:-1 tvg-id="AhoraTV.do" tvg-name="Ahora TV" tvg-country="DO" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="🇩🇴 Dominican Republic",Ahora TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -19,10 +19,6 @@ https://streamunoapp.com:3149/live/alegretvlive.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
-#EXTINF:-1 tvg-id="Ame47.do" tvg-name="Ame 47 RD" tvg-country="DO" tvg-logo="https://i.imgur.com/MUEbjeP.png" group-title="🇩🇴 Dominican Republic",Ame 47 RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
 #EXTINF:-1 tvg-id="Antena7.do@SD" tvg-name="Antena 7" tvg-country="DO" tvg-logo="https://i.imgur.com/i8p6W4s.png" group-title="🇩🇴 Dominican Republic",Antena 7
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -31,6 +27,10 @@ https://d1jagpxpm5efql.cloudfront.net/0_3/index.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://d1a97zgqlgov4d.cloudfront.net/2_3/index.m3u8
+#EXTINF:-1 tvg-id="AtabalTV.do@HD" tvg-name="Atabal TV FHD" tvg-country="DO" tvg-logo="https://imgur.com/QWR9SOH.png" group-title="🇩🇴 Dominican Republic",Atabal TV FHD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
 #EXTINF:-1 tvg-id="BajoTechoTV.do" tvg-name="Bajo Techo TV RD" tvg-country="DO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBqAiOepKPSBqw-KB2MP4vEAPH9WIDDjHT7ZdD-eY9NA&s" group-title="🇩🇴 Dominican Republic",Bajo Techo TV RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -63,6 +63,10 @@ https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Boreal RD" tvg-country="DO" tvg-logo="https://i.imgur.com/KSquHTG.png" group-title="🇩🇴 Dominican Republic",Boreal RD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://edge.essastream.com/borealtelevision/index.m3u8
 #EXTINF:-1 tvg-id="CanaTVDigital.do" tvg-name="Caña TV" tvg-country="DO" tvg-logo="data:image/png;base64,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" group-title="🇩🇴 Dominican Republic",Caña TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -135,18 +139,10 @@ https://hls.tvabierta.net/hls/036.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
-#EXTINF:-1 tvg-id="ChinolaTV.do" tvg-name="Chinola TV RD" tvg-country="DO" tvg-logo="https://i.imgur.com/ybud4dI.png" group-title="🇩🇴 Dominican Republic",Chinola TV RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
 #EXTINF:-1 tvg-id="CibaenaTV.do" tvg-name="Cibaeña TV" tvg-country="DO" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2986-294x165-FFFFFF.jpg" group-title="🇩🇴 Dominican Republic",Cibaeña TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
-#EXTINF:-1 tvg-id="CieloTV.do" tvg-name="Cielo TV" tvg-country="DO" tvg-logo="https://i.imgur.com/2PNw6BA.png" group-title="🇩🇴 Dominican Republic",Cielo TV
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
 #EXTINF:-1 tvg-id="CinevisionCanal19.do" tvg-name="Cinevision Canal 19" tvg-country="DO" tvg-logo="https://i.imgur.com/mJN2XNm.png" group-title="🇩🇴 Dominican Republic",Cinevision Canal 19
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -159,6 +155,10 @@ https://edge.essastream.com/citricotv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streamunoapp.com:3960/live/claroteledomlive.m3u8
+#EXTINF:-1 tvg-id="ClaroVisionTV.do@SD" tvg-name="Claro Visión TV HD" tvg-country="DO" tvg-logo="https://i.imgur.com/MpTgJMJ.png" group-title="🇩🇴 Dominican Republic",Claro Visión TV HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 #EXTINF:-1 tvg-id="CNTMasTV.do" tvg-name="CNT Mas TV RD" tvg-country="DO" tvg-logo="https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg" group-title="🇩🇴 Dominican Republic",CNT Mas TV RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -175,14 +175,14 @@ https://edge.essastream.com/codigotv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
-#EXTINF:-1 tvg-id="ColomeTV.do" tvg-name="Colome TV RD" tvg-country="DO" tvg-logo="https://colometv.com/assets/images/logo.png" group-title="🇩🇴 Dominican Republic",Colome TV RD
+#EXTINF:-1 tvg-id="ColomeTV.do" tvg-name="Colome TV RD" tvg-country="DO" tvg-logo="https://i.imgur.com/PaFpQxB.jpeg" group-title="🇩🇴 Dominican Republic",Colome TV RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://ss2.tvrdomi.com:1936/colometv/colometv/playlist.m3u8
 #EXTINF:-1 tvg-name="Color Vision RD" tvg-country="DO" tvg-logo="https://i.imgur.com/rkgWToA.jpg" group-title="🇩🇴 Dominican Republic",Color Vision RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
-https://hls.tvabierta.net/hls/009.m3u8
+https://live.eu-north-1a.cf.dmcdn.net/sec2(Xwe9xC9lo8emQMY95pgZqJIuNeFEw8V6-RiOKB1D4t-HtVcAGXPi8dPM4ssRjSkAnpSo-MK3M1EgA7X47uMr-unrTTRCXwJoSZwcotkx2uNo7KujetKptSNQ5dZVjl_z3tQg0NV9gavNiYGqwQEmROqOhPRGErGCXYn0SnyRGT8Owl0Oyv47-JCOu-deXA83)/dm/004/3/x7gy059/d/live-h264-480.m3u8?startdate=2026-12-16T14%3A06%3A09%2B0000
 #EXTINF:-1 tvg-id="CotubanamaTV.do" tvg-name="Cotubanama TV" tvg-country="DO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLRANaE2OvT1mSzYlUuk8Fl6X2QoXYnFS3paeKsMWovg&s" group-title="🇩🇴 Dominican Republic",Cotubanama TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -219,10 +219,6 @@ https://hls.tvabierta.net/hls/015.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
-#EXTINF:-1 tvg-id="EcosCanal57.do" tvg-name="Ecos Canal 57" tvg-country="DO" tvg-logo="https://imgur.com/ccFwraQ.png" group-title="🇩🇴 Dominican Republic",Ecos Canal 57
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8
 #EXTINF:-1 tvg-id="Ecovision.do" tvg-name="Ecovisión RD" tvg-country="DO" tvg-logo="https://grupomediosdelnorte.com/wp-content/uploads/2023/12/ECO3.png" group-title="🇩🇴 Dominican Republic",Ecovisión RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -311,6 +307,10 @@ https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8
+#EXTINF:-1 tvg-id="JPDTV.do@HD" tvg-name="JPD TV" tvg-country="DO" tvg-logo="https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png" group-title="🇩🇴 Dominican Republic",JPD TV
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8
 #EXTINF:-1 tvg-id="LaDescargaTV.do" tvg-name="La Descarga TV RD" tvg-country="DO" tvg-logo="https://imgur.com/kq1CrDE.png" group-title="🇩🇴 Dominican Republic",La Descarga TV RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -327,14 +327,14 @@ https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streamunoapp.com:3983/live/larutatvlive.m3u8
-#EXTINF:-1 tvg-id="LaVozdeMaria.do" tvg-name="La Voz De Maria RD" tvg-country="DO" tvg-logo="https://i.imgur.com/Zv8CxZX.png" group-title="🇩🇴 Dominican Republic",La Voz De Maria RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 #EXTINF:-1 tvg-id="LagunaTV.do" tvg-name="Laguna TV RD" tvg-country="DO" tvg-logo="https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg" group-title="🇩🇴 Dominican Republic",Laguna TV RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cnn.hostlagarto.com/lagutv/playlist.m3u8
+#EXTINF:-1 tvg-name="Latin Zone TV RD" tvg-country="DO" tvg-logo="https://i.imgur.com/duEDsne.png" group-title="🇩🇴 Dominican Republic",Latin Zone TV RD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8
 #EXTINF:-1 tvg-id="LatinaTVInternacional.do" tvg-name="Latina TV RD" tvg-country="DO" tvg-logo="https://i.imgur.com/UAfyeYT.png" group-title="🇩🇴 Dominican Republic",Latina TV RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -343,14 +343,6 @@ https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://soportedvb.click:3017/live/linierostvlive.m3u8
-#EXTINF:-1 tvg-id="LunaTVCanal53.do" tvg-name="Luna TV RD" tvg-country="DO" tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="🇩🇴 Dominican Republic",Luna TV RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8
-#EXTINF:-1 tvg-id="LuzDivinaTV.do" tvg-name="Luz Divina TV" tvg-country="DO" tvg-logo="https://imgur.com/BHZw3PK.jpeg" group-title="🇩🇴 Dominican Republic",Luz Divina TV
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://tv.wracanal10.com:3776/live/luzdivinatvlive.m3u8
 #EXTINF:-1 tvg-id="MaimonTVCanal3.do" tvg-name="Maimon TV Canal 3 HD" tvg-country="DO" tvg-logo="https://i.imgur.com/twldaaC.png" group-title="🇩🇴 Dominican Republic",Maimon TV Canal 3 HD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -383,10 +375,6 @@ https://video.udwn.net:19360/miturnotv/miturnotv.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://edge.essastream.com/miavisiontv/playlist.m3u8
-#EXTINF:-1 tvg-id="Microvision10.do" tvg-name="Microvision 10 RD" tvg-country="DO" tvg-logo="https://i.imgur.com/wMl1fNZ.png" group-title="🇩🇴 Dominican Republic",Microvision 10 RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8
 #EXTINF:-1 tvg-id="MontecristiDigital8.do" tvg-name="MonteCristi Digital" tvg-country="DO" tvg-logo="https://imgur.com/ExoOHQI.jpeg" group-title="🇩🇴 Dominican Republic",MonteCristi Digital
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -395,14 +383,6 @@ https://soportedvb.click:3400/live/montecristitvlive.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://fox.hostlagarto.com:8081/morrotv/playlist.m3u8
-#EXTINF:-1 tvg-id="Musavision.do" tvg-name="Musavision RD" tvg-country="DO" tvg-logo="https://i.imgur.com/wMse6cT.png" group-title="🇩🇴 Dominican Republic",Musavision RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="NaranjaTV.do" tvg-name="Naranja TV" tvg-country="DO" tvg-logo="https://i.imgur.com/g7iFN3s.png" group-title="🇩🇴 Dominican Republic",Naranja TV
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8
 #EXTINF:-1 tvg-id="NavarreteTelevision.do" tvg-name="Navarrete TV" tvg-country="DO" tvg-logo="https://dominicanchannels.com/wp-content/uploads/navarrete.png" group-title="🇩🇴 Dominican Republic",Navarrete TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -451,10 +431,10 @@ https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8
-#EXTINF:-1 tvg-id="PuntoTV.do" tvg-name="Punto TV" tvg-country="DO" tvg-logo="https://i.imgur.com/k0jR4Gc.jpeg" group-title="🇩🇴 Dominican Republic",Punto TV
+#EXTINF:-1 tvg-id="PuntoTV.do@SD" tvg-name="Punto TV FHD" tvg-country="DO" tvg-logo="https://imgur.com/vfvN6ox.png" group-title="🇩🇴 Dominican Republic",Punto TV FHD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
-https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/chunklist_w1822190565.m3u8
+https://fox.hostlagarto.com:8081/puntotv/index.m3u8
 #EXTINF:-1 tvg-id="RTelevision.do" tvg-name="R Television RD" tvg-country="DO" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg" group-title="🇩🇴 Dominican Republic",R Television RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -475,14 +455,10 @@ https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streamrd.cloud:5443/LiveApp/streams/J3E3REmLNBzirS9A10575071547538.m3u8
-#EXTINF:-1 tvg-id="RNN.do" tvg-name="RNN" tvg-country="DO" tvg-logo="https://i.imgur.com/12Z9qPw.png" group-title="🇩🇴 Dominican Republic",RNN
+#EXTINF:-1 tvg-id="RocavisionTV.do@SD" tvg-name="Rocavision TV" tvg-country="DO" tvg-logo="https://imgur.com/FkHqqsi.jpg" group-title="🇩🇴 Dominican Republic",Rocavision TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
-https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8
-#EXTINF:-1 tvg-id="RNN.do@DOS" tvg-name="RNN DOS" tvg-country="DO" tvg-logo="https://i.imgur.com/12Z9qPw.png" group-title="🇩🇴 Dominican Republic",RNN DOS
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://2-fss-2.streamhoster.com/pl_138/206532-6829912-1/playlist.m3u8
+https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8
 #EXTINF:-1 tvg-id="RomanaTVCanal42.do" tvg-name="Romana TV" tvg-country="DO" tvg-logo="https://i.imgur.com/EXnsmhx.png" group-title="🇩🇴 Dominican Republic",Romana TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -519,10 +495,6 @@ https://stream1.28tv.online/Simavision/tracks-v1/index.fmp4.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
-#EXTINF:-1 tvg-id="SuperTV55.do" tvg-name="Super TV 55" tvg-country="DO" tvg-logo="https://3.bp.blogspot.com/-WO2ZKryfWoU/Wr1pO5clk_I/AAAAAAAAdJk/QYRg8_bp4OgmIWI55Y4m6i5o8RiWfCHWwCLcBGAs/s200/SuperTV55.jpg" group-title="🇩🇴 Dominican Republic",Super TV 55
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://ss2.tvrdomi.com:1936/supertv55/supertv55/playlist.m3u8
 #EXTINF:-1 tvg-id="Super7FM.do@SD" tvg-name="Super7FM HD" tvg-country="DO" tvg-logo="https://i.imgur.com/9Vntfdz.png" group-title="🇩🇴 Dominican Republic",Super7FM HD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -579,10 +551,6 @@ https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Telecentro RD" tvg-country="DO" tvg-logo="https://i.imgur.com/F17zNXh.png" group-title="🇩🇴 Dominican Republic",Telecentro RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://ds.tvabierta.net/memfs/a581f58a-76a9-4025-8eda-4b0e5c37963e_output_0.m3u8?session=RNHyRtPpZxqTu62bVyoVyo
 #EXTINF:-1 tvg-id="TeleCibaoHD.do" tvg-name="TeleCibao RD" tvg-country="DO" tvg-logo="https://i.imgur.com/IpInp05.png" group-title="🇩🇴 Dominican Republic",TeleCibao RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -611,10 +579,6 @@ https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streamunoapp.com:3366/live/telemetrolive.m3u8
-#EXTINF:-1 tvg-id="Telemicro.do" tvg-name="Telemicro" tvg-country="DO" tvg-logo="https://i.imgur.com/WhgySAk.png" group-title="🇩🇴 Dominican Republic",Telemicro
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://ds.tvabierta.net/memfs/efab0d97-68d8-414e-8cdc-23d539b09944_output_0.m3u8?session=Uvq4YHBZzXpks84KKdgtrk
 #EXTINF:-1 tvg-id="Telenord8.do" tvg-name="Telenord 8" tvg-country="DO" tvg-logo="https://i.imgur.com/67Wb7zq.png" group-title="🇩🇴 Dominican Republic",Telenord 8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -631,6 +595,10 @@ https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Telesantodomingo.do@SD" tvg-name="Telesantodomingo HD" tvg-country="DO" tvg-logo="https://i.imgur.com/rI8c5UM.png" group-title="🇩🇴 Dominican Republic",Telesantodomingo HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://vdopanel.jlahozconsulting.com:3769/live/santodomingolive.m3u8
 #EXTINF:-1 tvg-id="Telesistema11.do@SD" tvg-name="Telesistema" tvg-country="DO" tvg-logo="https://i.imgur.com/ZzeZKCu.png" group-title="🇩🇴 Dominican Republic",Telesistema
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -652,12 +620,6 @@ https://hls.tvabierta.net/hls/029.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://soportedvb.click:3413/live/televerlive.m3u8
-#EXTINF:-1 tvg-id="TeleviaductoCanal3.do@SD" tvg-name="Televiaducto" tvg-country="DO" tvg-logo="https://i.imgur.com/M9A6hqR.png" group-title="🇩🇴 Dominican Republic",Televiaducto
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
-#EXTVLCOPT:http-referrer=https://player.castr.com/
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://stream.televiaducto.com.do/secure-hls/canal3.m3u8?hls_ctx=52u80305&e=1795419335&t=382f8486a771e1e8cee45dba919886ea90849d463185601f0b27c3e0dce2b1cb
 #EXTINF:-1 tvg-id="TelevisiondelEste.do" tvg-name="Television del Este" tvg-country="DO" tvg-logo="https://i.imgur.com/mmjbcGr.png" group-title="🇩🇴 Dominican Republic",Television del Este
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -670,10 +632,6 @@ https://edge.essastream.com/tenarensestvrd/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
-#EXTINF:-1 tvg-id="ToraCanal69.do" tvg-name="Tora Canal 69" tvg-country="DO" tvg-logo="https://i.imgur.com/NqvVSaI.jpeg" group-title="🇩🇴 Dominican Republic",Tora Canal 69
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://tv.wracanal10.com:3012/live/latoratvlive.m3u8
 #EXTINF:-1 tvg-id="TopicalMoonRD.do" tvg-name="Tropical Moon RD" tvg-country="DO" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3900-294x165-FFFFFF.jpg" group-title="🇩🇴 Dominican Republic",Tropical Moon RD
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -706,10 +664,6 @@ https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8
-#EXTINF:-1 tvg-id="TVPlata.do@SD" tvg-name="TV Plata" tvg-country="DO" tvg-logo="https://i.imgur.com/r3urUnn.png" group-title="🇩🇴 Dominican Republic",TV Plata
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8
 #EXTINF:-1 tvg-id="TVQuisqueya.us" tvg-name="TV Quisqueya" tvg-country="DO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREI-UiI-BwX5LaQkgq5VthjT7bp2ULNgAe_zLB6HsHnw&s=10" group-title="🇩🇴 Dominican Republic",TV Quisqueya
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -734,10 +688,6 @@ https://www.uvatvhd.com/hls.php?file=live.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8
-#EXTINF:-1 tvg-id="Vallevision.do" tvg-name="Vallevision RD" tvg-country="DO" tvg-logo="https://i.imgur.com/lNpgFAU.png" group-title="🇩🇴 Dominican Republic",Vallevision RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8
 #EXTINF:-1 tvg-id="VegaTeve.do" tvg-name="Vega Teve" tvg-country="DO" tvg-logo="https://i.imgur.com/jiyMOZx.png" group-title="🇩🇴 Dominican Republic",Vega Teve
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -770,10 +720,6 @@ https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cloud5.zastv.net/hls/zastv.m3u8
-#EXTINF:-1 tvg-id="ZincNombreTV.do" tvg-name="Zinc TV" tvg-country="DO" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3751-294x165-FFFFFF.jpg" group-title="🇩🇴 Dominican Republic",Zinc TV
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ZonavisionTV.do" tvg-name="Zonavision TV" tvg-country="DO" tvg-logo="https://imgur.com/B3PrrMH.png" group-title="🇩🇴 Dominican Republic",Zonavision TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -858,10 +804,6 @@ https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://edge.enhdtv.com/faptv/index.m3u8
-#EXTINF:-1 tvg-id="RedAmericaTV.bo" tvg-name="Red America TV" tvg-country="BO" tvg-logo="https://i.imgur.com/qYNmeDe.png" group-title="🇧🇴 Bolivia",Red America TV
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://edge.enhdtv.com/redamerica/index.m3u8
 #EXTINF:-1 tvg-id="13Festival.cl" tvg-name="13 Festival" tvg-country="CL" tvg-logo="https://i.imgur.com/Ymk6j5o.png" group-title="🇨🇱 Chile",13 Festival
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -882,10 +824,18 @@ https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://live.amelbatv.co:81/anctvlive/index.m3u8
+#EXTINF:-1 tvg-id="BendicionChannel.co@HD" tvg-name="Bendicion Channel HD" tvg-country="CO" tvg-logo="https://i.imgur.com/yKzV7m7.png" group-title="🇨🇴 Colombia",Bendicion Channel HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
 #EXTINF:-1 tvg-id="BUMTelevision.co" tvg-name="BUM Televisión" tvg-country="CO" tvg-logo="https://i.imgur.com/I0eGYI0.png" group-title="🇨🇴 Colombia",BUM Televisión
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://movil.ejeserver.com/live/visiondorada.m3u8
+#EXTINF:-1 tvg-id="CaliTV.co@SD" tvg-name="Cali TV" tvg-country="CO" tvg-logo="https://i.imgur.com/2312Luq.png" group-title="🇨🇴 Colombia",Cali TV
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://5ab772334c39c.streamlock.net/live-calitv/calitv1/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal2AlpavisionNeiva.co" tvg-name="Canal 2" tvg-country="CO" tvg-logo="https://i.imgur.com/Yv8XIGW.png" group-title="🇨🇴 Colombia",Canal 2
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -914,10 +864,22 @@ https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://video.ejeserver.com/live/mcitelevision.m3u8
+#EXTINF:-1 tvg-id="NSTV.co@SD" tvg-name="NSTV FHD" tvg-country="CO" tvg-logo="https://i.imgur.com/ES6xFAv.png" group-title="🇨🇴 Colombia",NSTV FHD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
+#EXTINF:-1 tvg-id="OasisTV.co@SD" tvg-name="Oasis TV HD" tvg-country="CO" tvg-logo="https://i.imgur.com/VKYzFpZ.png" group-title="🇨🇴 Colombia",Oasis TV HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8
 #EXTINF:-1 tvg-id="ParrandaVallenata.co" tvg-name="Parranda Vallenata" tvg-country="CO" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" group-title="🇨🇴 Colombia",Parranda Vallenata
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 tvg-id="RCMTV.co" tvg-name="RCM FHD" tvg-country="CO" tvg-logo="https://i.imgur.com/irOotYz.png" group-title="🇨🇴 Colombia",RCM FHD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://samsungau-rialtosamsungaustralia-al2rg.amagi.tv/playlist/samsungau-rialtosamsungaustralia/playlist.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co" tvg-name="RCN" tvg-country="CO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTakjSWTPfTdegAaCqcHO2Jquxz4zLnQO1Ec7KhYhMWBg&s=10" group-title="🇨🇴 Colombia",RCN
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -966,10 +928,22 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://lstv.duckdns.org:449/hls/lstv.m3u8
+#EXTINF:-1 tvg-id="TDtv.cr@SD" tvg-name="TDtv HD" tvg-country="CR" tvg-logo="https://i.imgur.com/OFSOvpd.jpg" group-title="🇨🇷 Costa Rica",TDtv HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://cloudvideo.servers10.com:8081/8230/index.m3u8
+#EXTINF:-1 tvg-id="TeleBrunca.cr@SD" tvg-name="TeleBrunca HD" tvg-country="CR" tvg-logo="https://i.imgur.com/m3xu6Ms.png" group-title="🇨🇷 Costa Rica",TeleBrunca HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMas.cr" tvg-name="TeleMas" tvg-country="CR" tvg-logo="https://i.imgur.com/5Rc8mA5.png" group-title="🇨🇷 Costa Rica",TeleMas
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="TeleSURCostaRica.cr@SD" tvg-name="TeleSUR Costa Rica HD" tvg-country="CR" tvg-logo="https://i.imgur.com/KUpgeOf.png" group-title="🇨🇷 Costa Rica",TeleSUR Costa Rica HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://s1.tvdatta.com:3582/live/telesurlive.m3u8
 #EXTINF:-1 tvg-name="Televisión" tvg-country="CR" tvg-logo="https://i.imgur.com/oxycMeA.png" group-title="🇨🇷 Costa Rica",Televisión
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1002,7 +976,7 @@ https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="PlutoTVTelenovelasClasicas.de" tvg-name="Pluto TV Telenovelas Clásicas" tvg-country="DE" tvg-logo="https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png" group-title="🇩🇪 Germany",Pluto TV Telenovelas Clásicas
+#EXTINF:-1 tvg-id="PlutoTVTelenovelasClasicas.de" tvg-name="Telenovelas Clásicas" tvg-country="DE" tvg-logo="https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png" group-title="🇩🇪 Germany",Telenovelas Clásicas
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
@@ -1018,11 +992,7 @@ https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://s.emisoras.tv:8081/atv/index.m3u8
-#EXTINF:-1 tvg-name="Canal 6 Honduras" tvg-country="HN" tvg-logo="https://graph.facebook.com/canal6hn/picture?width=200&height=200" group-title="🇭🇳 Honduras",Canal 6 Honduras
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://video.dataserv.cc:3910/live/canal6honduraslive.m3u8
-#EXTINF:-1 tvg-name="AMC Series Latin America" tvg-logo="https://i.imgur.com/78K7mvQ.png" group-title="🌎 Latin America",AMC Series Latin America
+#EXTINF:-1 tvg-name="AMC Series" tvg-logo="https://i.imgur.com/78K7mvQ.png" group-title="🌎 Latin America",AMC Series
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streaming.onnethn.com/AMC/tracks-v1a1/mono.ts.m3u8
@@ -1030,10 +1000,14 @@ https://streaming.onnethn.com/AMC/tracks-v1a1/mono.ts.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
-#EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-name="Azteca Internacional" tvg-country="MX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="🇲🇽 Mexico",Azteca Internacional
+#EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-name="Azteca" tvg-country="MX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="🇲🇽 Mexico",Azteca
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+#EXTINF:-1 tvg-name="Como Dice El Dicho" tvg-country="MX" tvg-logo="https://i.imgur.com/NGC5ZDU.png" group-title="🇲🇽 Mexico",Como Dice El Dicho
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/04363255-8c02-47b6-bd52-4e2f0b5fba67/2.m3u8
 #EXTINF:-1 tvg-id="ConectaTV.mx" tvg-name="Conecta TV" tvg-country="MX" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="🇲🇽 Mexico",Conecta TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1046,6 +1020,10 @@ https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="La Familia del Barrio" tvg-country="MX" tvg-logo="https://i.imgur.com/34KLZwh.jpeg" group-title="🇲🇽 Mexico",La Familia del Barrio
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://jmp2.uk/plu-668c566d08d5490008075948.m3u8
 #EXTINF:-1 tvg-id="PopcornCentral.mx" tvg-name="Popcorn Central" tvg-country="MX" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="🇲🇽 Mexico",Popcorn Central
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1058,15 +1036,11 @@ https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 http://167.249.23.102:8000/play/a0g8/index.m3u8
-#EXTINF:-1 tvg-name="Spectrum Noticias Todo El Día" tvg-country="US" tvg-logo="https://i.imgur.com/1sLmdqY.jpeg" group-title="Noticias",Spectrum Noticias Todo El Día
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://dbrb49pjoymg4.cloudfront.net/10001/99951414/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951414&ads.xumo_streamId=99951414&ads.channelId=99951414&ads.channelName=CharterSpectrumNoticias&ads.caid=CharterSpectrumNoticias&ads.csid=xumo_desktopweb_CharterSpectrumNoticias_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4229&ads.xumo_contentName=CharterSpectrumNoticias&ads.xumo_providerId=4229&ads.xumo_providerName=CharterSpectrumNoticias&ads.asnw=&ads.xumo_channelName=CharterSpectrumNoticias&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=6ef60798-af9d-291c-1b5c-b193c8b492fe&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB1-7&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 #EXTINF:-1 tvg-id="Canal8CCProducciones.py" tvg-name="Canal 8 C&C" tvg-country="PY" tvg-logo="https://i.imgur.com/SVj5fjg.jpg" group-title="🇵🇾 Paraguay",Canal 8 C&C
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
-#EXTINF:-1 tvg-id="AutenticaTelevision.pe" tvg-name="Auténtica Televisión" tvg-country="PE" tvg-logo="https://i.imgur.com/bEJK3RN.png" group-title="🇵🇪 Peru",Auténtica Televisión
+#EXTINF:-1 tvg-id="AutenticaTelevision.pe" tvg-name="Auténtica TV" tvg-country="PE" tvg-logo="https://i.imgur.com/bEJK3RN.png" group-title="🇵🇪 Peru",Auténtica TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://live.obslivestream.com/autenticatvmux/index.m3u8
@@ -1102,18 +1076,14 @@ https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Tres" tvg-country="PR" tvg-logo="https://i.imgur.com/FzQNuPc.png" group-title="🇵🇷 Puerto Rico",TV Tres
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://cloudvideo.servers10.com:8081/8230/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="WAPATV41.pr" tvg-name="WAPA+" tvg-country="PR" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUp3bk6l1f_wqDxbi1mk23PsBGM5XjWHfGhg&s" group-title="🇵🇷 Puerto Rico",WAPA+
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://d15svg0m77868y.cloudfront.net/v1/hemisphere_wapaplus_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="WIPRTV61.pr" tvg-name="WIPR Puerto Rico" tvg-country="PR" tvg-logo="https://graph.facebook.com/wiprtv/picture?width=200&height=200" group-title="🇵🇷 Puerto Rico",WIPR Puerto Rico
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://streamwipr.pr/hls/stream/index.m3u8
-#EXTINF:-1 tvg-name="Como Dice El Dicho" tvg-country="MX" tvg-logo="https://i.imgur.com/NGC5ZDU.png" group-title="Series",Como Dice El Dicho
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/04363255-8c02-47b6-bd52-4e2f0b5fba67/2.m3u8
 #EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV Arcos" tvg-country="ES" tvg-logo="https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200" group-title="🇪🇸 Spain",7TV Arcos
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1134,10 +1104,6 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://jmp2.uk/plu-67f95fa76b11614ab0caaef3.m3u8
-#EXTINF:-1 tvg-name="La Familia del Barrio" tvg-country="ES" tvg-logo="https://i.imgur.com/34KLZwh.jpeg" group-title="🇪🇸 Spain",La Familia del Barrio
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://jmp2.uk/plu-668c566d08d5490008075948.m3u8
 #EXTINF:-1 tvg-name="Mi Bella Genio" tvg-country="ES" tvg-logo="https://i.imgur.com/wYjjHjm.jpeg" group-title="🇪🇸 Spain",Mi Bella Genio
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1146,7 +1112,7 @@ https://jmp2.uk/plu-68ffc086a530e036bc8f0305.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
-#EXTINF:-1 tvg-name="Pokémon en Español" tvg-country="ES" tvg-logo="https://i.imgur.com/VBwulRC.jpeg" group-title="🇪🇸 Spain",Pokémon en Español
+#EXTINF:-1 tvg-name="Pokémon" tvg-country="ES" tvg-logo="https://i.imgur.com/VBwulRC.jpeg" group-title="🇪🇸 Spain",Pokémon
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://jmp2.uk/plu-69e6be40fde57cd5ba562b29.m3u8
@@ -1202,6 +1168,14 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNLatino.us@SD" tvg-name="3ABN Latino" tvg-country="US" tvg-logo="https://i.imgur.com/Ugb4AFo.png" group-title="🇺🇸 United States",3ABN Latino
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="6WiseTv.us@SD" tvg-name="6 Wise Tv HD" tvg-country="US" tvg-logo="https://jrlist70.pages.dev/list/wise.png" group-title="🇺🇸 United States",6 Wise Tv HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://live.enhdtv.com:8081/8150/index.m3u8
 #EXTINF:-1 tvg-id="YTATV.us" tvg-name="Accion FreeTV" tvg-country="US" tvg-logo="https://i.imgur.com/UDpDJ7v.png" group-title="🇺🇸 United States",Accion FreeTV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1214,11 +1188,15 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=2550
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericaTeVe.pr" tvg-name="America TV USA" tvg-country="US" tvg-logo="https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg" group-title="🇺🇸 United States",America TV USA
+#EXTINF:-1 tvg-id="AmericaTeVe.pr" tvg-name="America TV" tvg-country="US" tvg-logo="https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg" group-title="🇺🇸 United States",America TV
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://live.gideo.video/americateve2/master.m3u8
-#EXTINF:-1 tvg-id="AvatarLaLeyendadeAang.us" tvg-name="Avatar: La Leyenda de Aang" tvg-country="US" tvg-logo="https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png" group-title="🇺🇸 United States",Avatar: La Leyenda de Aang
+#EXTINF:-1 tvg-name="Aquí y Ahora" tvg-country="US" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfiMPJ37b83VPxKcR12BxSTkzw86pCMq84PqNxqdsyPw&s=10" group-title="🇺🇸 United States",Aquí y Ahora
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://linear-306.frequency.stream/mt/studio/306/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="AvatarLaLeyendadeAang.us" tvg-name="Avatar" tvg-country="US" tvg-logo="https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png" group-title="🇺🇸 United States",Avatar
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
@@ -1334,6 +1312,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=3528
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
+#EXTINF:-1 tvg-name="FreeTV Estelar" tvg-country="US" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMREfgLqwSCJqhW2w5o5NGKEVgatwRJf7xcWjQ0o_dQ&s=10" group-title="🇺🇸 United States",FreeTV Estelar
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://d38sud5af047z8.cloudfront.net/ftveu.m3u8
 #EXTINF:-1 tvg-id="Galavision.us@EastHD" tvg-name="Galavision" tvg-country="US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Galavision_Logo_2024.svg/960px-Galavision_Logo_2024.svg.png" group-title="🇺🇸 United States",Galavision
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1342,7 +1324,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8
-#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us" tvg-name="HBO Family Latin America" tvg-country="US" tvg-logo="https://i.imgur.com/I8warjt.png" group-title="🇺🇸 United States",HBO Family Latin America
+#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us" tvg-name="HBO Family" tvg-country="US" tvg-logo="https://i.imgur.com/I8warjt.png" group-title="🇺🇸 United States",HBO Family
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
@@ -1398,6 +1380,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=757
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
+#EXTINF:-1 tvg-name="NBC 4 New York" tvg-country="US" tvg-logo="https://i.imgur.com/IuIBs2h.png" group-title="🇺🇸 United States",NBC 4 New York
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a
 #EXTINF:-1 tvg-id="News12Brooklyn.us" tvg-name="News 12 Brooklyn" tvg-country="US" tvg-logo="https://i.imgur.com/fvcOzzK.png" group-title="🇺🇸 United States",News 12 Brooklyn
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1466,10 +1452,10 @@ https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
-#EXTINF:-1 tvg-id="TastemadeenEspanol.us" tvg-name="Tastemade TV" tvg-country="US" tvg-logo="https://i.imgur.com/8s6aRwv.png" group-title="🇺🇸 United States",Tastemade TV
+#EXTINF:-1 tvg-name="Spectrum Noticias" tvg-country="US" tvg-logo="https://i.imgur.com/1sLmdqY.jpeg" group-title="🇺🇸 United States",Spectrum Noticias
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
-https://tastemadees16us-xumo.amagi.tv/playlist.m3u8
+https://dbrb49pjoymg4.cloudfront.net/10001/99951414/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951414&ads.xumo_streamId=99951414&ads.channelId=99951414&ads.channelName=CharterSpectrumNoticias&ads.caid=CharterSpectrumNoticias&ads.csid=xumo_desktopweb_CharterSpectrumNoticias_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4229&ads.xumo_contentName=CharterSpectrumNoticias&ads.xumo_providerId=4229&ads.xumo_providerName=CharterSpectrumNoticias&ads.asnw=&ads.xumo_channelName=CharterSpectrumNoticias&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=6ef60798-af9d-291c-1b5c-b193c8b492fe&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB1-7&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 #EXTINF:-1 tvg-name="Telemundo 47" tvg-country="US" tvg-logo="https://i.imgur.com/kGsaCeT.jpeg" group-title="🇺🇸 United States",Telemundo 47
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1574,14 +1560,6 @@ http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
-#EXTINF:-1 tvg-id="XITENuevoLatino.us" tvg-name="XITE Nuevo" tvg-country="US" tvg-logo="https://i.imgur.com/2qyl2y3.png" group-title="🇺🇸 United States",XITE Nuevo
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8
-#EXTINF:-1 tvg-id="XITESiempreLatino.us" tvg-name="XITE Siempre" tvg-country="US" tvg-logo="https://i.imgur.com/bwmIEgG.png" group-title="🇺🇸 United States",XITE Siempre
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://d1xc25jm9e0l4b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xplkt8i7m24dc/XITE_Siempre_Latino.m3u8
 #EXTINF:-1 tvg-id="YuGiOhenespanol.us" tvg-name="Yu-Gi-Oh!" tvg-country="US" tvg-logo="https://i.imgur.com/VH8RiHg.png" group-title="🇺🇸 United States",Yu-Gi-Oh!
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1594,30 +1572,42 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
+#EXTINF:-1 tvg-id="IslaTV.ve@SD" tvg-name="Isla TV" tvg-country="VE" tvg-logo="https://i.imgur.com/l11Ixhi.jpeg" group-title="🇻🇪 Venezuela",Isla TV
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
+#EXTINF:-1 tvg-id="LGDTelevision.ve@SD" tvg-name="LGD Television HD" tvg-country="VE" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg" group-title="🇻🇪 Venezuela",LGD Television HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-name="MAX Anime" tvg-country="VE" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="🇻🇪 Venezuela",MAX Anime
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT.ve@SD" tvg-name="TRT" tvg-country="VE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="🇻🇪 Venezuela",TRT
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
+#EXTINF:-1 tvg-id="TVS.ve@SD" tvg-name="TVS HD" tvg-country="VE" tvg-logo="https://i.imgur.com/J8ztiAN.png" group-title="🇻🇪 Venezuela",TVS HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
+#EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-name="Venevisión Internacional HD" tvg-country="VE" tvg-logo="https://i.imgur.com/vtGED07.jpg" group-title="🇻🇪 Venezuela",Venevisión Internacional HD
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+#EXTINF:-1 tvg-id="VepacoTV.ve@SD" tvg-name="Vepaco TV" tvg-country="VE" tvg-logo="https://i.imgur.com/0bqJksL.png" group-title="🇻🇪 Venezuela",Vepaco TV
+#EXTVLCOPT:network-caching=2500
+#EXTVLCOPT:http-reconnect=true
+https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 #EXTINF:-1 tvg-name="Amo Mi Planeta" tvg-logo="https://lovetvchannels.com/wp-content/uploads/2025/04/LoveThePlanet_circle.png" group-title="🌐 International",Amo Mi Planeta
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/1080p/index.m3u8
-#EXTINF:-1 tvg-name="Aquí y Ahora" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfiMPJ37b83VPxKcR12BxSTkzw86pCMq84PqNxqdsyPw&s=10" group-title="🌐 International",Aquí y Ahora
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://linear-306.frequency.stream/mt/studio/306/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-name="Boreal RD" tvg-logo="https://i.imgur.com/KSquHTG.png" group-title="🌐 International",Boreal RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://edge.essastream.com/borealtelevision/index.m3u8
 #EXTINF:-1 tvg-name="Canal 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScSKIsuGU7e-fqsqDRmU9wc_JB_dXLQDCz2pEE97TuFw&s=10" group-title="🌐 International",Canal 2
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="Cine Estrella" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHq2tgwmtCYcgnPPaYMXxFiYWuf0-B_bsqOYnz019GSg&s" group-title="🌐 International",Cine Estrella
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8
 #EXTINF:-1 tvg-name="Clases De Inglés" tvg-logo="https://play-lh.googleusercontent.com/OdyJaw1kjgPmU_OlOgzAalPdWU21iD6Wkkr9NfPPN09U7xdhW__2QUcSk0RQNji2ZQ=w480-h960-rw" group-title="🌐 International",Clases De Inglés
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
@@ -1630,31 +1620,7 @@ https://d1lnbiqw2cduwy.cloudfront.net/que_culpa_tiene_fatmagul.m3u8
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://streamtv.intervenhosting.net:3355/live/fortunatvlive.m3u8
-#EXTINF:-1 tvg-name="FreeTV Estelar" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMREfgLqwSCJqhW2w5o5NGKEVgatwRJf7xcWjQ0o_dQ&s=10" group-title="🌐 International",FreeTV Estelar
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://d38sud5af047z8.cloudfront.net/ftveu.m3u8
 #EXTINF:-1 tvg-name="Infantil Canal" tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="🌐 International",Infantil Canal
 #EXTVLCOPT:network-caching=2500
 #EXTVLCOPT:http-reconnect=true
 https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
-#EXTINF:-1 tvg-name="Latin Zone TV RD" tvg-logo="https://i.imgur.com/duEDsne.png" group-title="🌐 International",Latin Zone TV RD
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8
-#EXTINF:-1 tvg-name="Logos TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq7wwwx0jtxsvI5362FHf7jePZVamPXxTjqpSkuRiV0A&s=10" group-title="🌐 International",Logos TV
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://streamer1.streamhost.org/salive/logoskidsH/chunklist_w2099826564.m3u8
-#EXTINF:-1 tvg-name="NBC 4 New York" tvg-logo="https://i.imgur.com/IuIBs2h.png" group-title="🌐 International",NBC 4 New York
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a
-#EXTINF:-1 tvg-name="Todo Cine" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXmgIylHHR_KcE_ZoyvrmPbHa1Xp2KItBi5DX8YjGUBw&s=10" group-title="🌐 International",Todo Cine
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Tres" tvg-logo="https://i.imgur.com/FzQNuPc.png" group-title="🌐 International",TV Tres
-#EXTVLCOPT:network-caching=2500
-#EXTVLCOPT:http-reconnect=true
-https://cloudvideo.servers10.com:8081/8230/tracks-v1a1/mono.m3u8
